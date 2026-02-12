@@ -27,11 +27,17 @@
     "@nestjs/config": "^4.0.3",
     "@nestjs/core": "^11.0.1",
     "@nestjs/platform-express": "^11.0.1",
+    "@remotion/bundler": "^4.0.421",
+    "@remotion/cli": "^4.0.421",
+    "@remotion/renderer": "^4.0.421",
     "cheerio": "^1.2.0",
     "google-trends-api": "^4.9.2",
     "langchain": "^1.2.23",
     "playwright": "^1.58.2",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
     "reflect-metadata": "^0.2.2",
+    "remotion": "^4.0.421",
     "rxjs": "^7.8.1"
   },
   "devDependencies": {
